@@ -17,3 +17,8 @@ questions and are tested only on resolved questions (contest rule: no human in t
   and a lock so two runs never overlap.
 - Added `backtest.py` (resolved questions only, never posts), offline tests, the launchd
   job (every 20 minutes) and its wrapper.
+
+## 2026-12-09: code made public
+- Eddie approved open-sourcing. Public repo: https://github.com/eddie561/sidehustle-metaculus-bot
+  (this folder, pushed with `git subtree split --prefix=bot`; the sync command is in
+  `docs/ENGINE2.md`). No code change.
