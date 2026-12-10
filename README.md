@@ -30,10 +30,10 @@ Claude subscription. If the credits are missing, it stays switched off. A paid k
 would need Eddie's OK first, capped at $100 a season.
 
 ## Switching it on (the one step for Eddie)
-1. Open `bot/.env.example`, save a copy named `.env` in the same folder, and paste in
-   the Metaculus bot token, the AskNews id and secret, and the Metaculus credit key.
-   Then change `BOT_ENABLED=false` to `BOT_ENABLED=true`.
-2. Tell Claude. Claude checks it and starts the 20-minute job. You type nothing else.
+1. Claude runs `add_keys.sh`. A small box pops up on the Mac Mini's screen for each key
+   (Metaculus bot token, Metaculus credit key, AskNews id and secret). Eddie pastes the
+   key and clicks Save. The keys go straight into `.env`; Claude never sees them.
+2. Claude then checks everything, sets `BOT_ENABLED=true` and starts the 20-minute job.
 
 ## Switching it off
 Tell Claude, or change `BOT_ENABLED=true` back to `false` in `.env`. Either way it
@@ -53,6 +53,7 @@ rounds, switch it off.
 - `guards.py`: the money rule and the on/off switch. `ledger.py`: answered questions and run lock.
 - `main.py`, `bot_helpers.py`, `integrations/`: the official Metaculus template (forecasting logic).
 - `backtest.py`: tests on resolved questions; never posts.
+- `add_keys.sh`: pop-up boxes for pasting the keys into `.env`.
 - `run.sh` + `com.sidehustle.metaculus-bot.plist`: the 20-minute job.
 - `tests/`: offline checks (no tokens, no credits used).
 - `bot-form-answers.md`: draft answers for the Metaculus "Create Bot" form.

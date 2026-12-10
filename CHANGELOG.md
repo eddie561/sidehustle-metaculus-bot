@@ -22,3 +22,8 @@ questions and are tested only on resolved questions (contest rule: no human in t
 - Eddie approved open-sourcing. Public repo: https://github.com/eddie561/sidehustle-metaculus-bot
   (this folder, pushed with `git subtree split --prefix=bot`; the sync command is in
   `docs/ENGINE2.md`). No code change.
+
+## 2026-12-09: license and key helper
+- Added `LICENSE` (MIT for this repo's own files; the Metaculus template files are excluded
+  and stay its authors') and `add_keys.sh` (pop-up boxes to paste keys into `.env`).
+  No forecasting code changed.
