@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Side Hustle Metaculus bot. Runs every 20 minutes, around the clock.
+     Load only after bot/.env has the tokens:
+       cp com.sidehustle.metaculus-bot.plist ~/Library/LaunchAgents/
+       launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.sidehustle.metaculus-bot.plist
+     Stop:  launchctl bootout gui/$(id -u)/com.sidehustle.metaculus-bot -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.sidehustle.metaculus-bot</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/eddiejordao/Projects/side-hustle/bot/run.sh</string>
+  </array>
+  <key>WorkingDirectory</key><string>/Users/eddiejordao/Projects/side-hustle/bot</string>
+  <key>StartInterval</key><integer>1200</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/eddiejordao/Projects/side-hustle/bot/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/eddiejordao/Projects/side-hustle/bot/logs/launchd.err.log</string>
+  <key>ProcessType</key><string>Background</string>
+</dict>
+</plist>
