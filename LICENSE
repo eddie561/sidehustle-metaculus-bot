@@ -1,12 +1,6 @@
-MIT License (for this repository's own files)
+MIT License
 
 Copyright (c) 2026 Eddie Jordao
-
-Covers the files written for this bot: guards.py, ledger.py, run_bot.py, backtest.py,
-run.sh, add_keys.sh, com.sidehustle.metaculus-bot.plist, tests/, and the docs.
-It does NOT cover main.py, bot_helpers.py or integrations/: those come from the official
-Metaculus template bot (github.com/Metaculus/metac-bot-template), which carries no license
-file and belongs to its authors. The forecasting-tools library is MIT-licensed by Metaculus.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of the
 covered files (the "Software"), to deal in the Software without restriction, including
