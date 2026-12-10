@@ -15,12 +15,13 @@ label() {
     OPENROUTER_API_KEY) echo "The free OpenRouter key Metaculus sent you for the bot" ;;
     ASKNEWS_CLIENT_ID)  echo "AskNews Client ID (from asknews.app, API credentials)" ;;
     ASKNEWS_SECRET)     echo "AskNews Client Secret (from asknews.app, API credentials)" ;;
+    ASKNEWS_API_KEY)    echo "AskNews API key (asknews.app dashboard, Create key; shown once)" ;;
     *) echo "$1" ;;
   esac
 }
 
 if [ $# -gt 0 ]; then names=("$@"); FORCE=1
-else names=(METACULUS_TOKEN OPENROUTER_API_KEY ASKNEWS_CLIENT_ID ASKNEWS_SECRET); FORCE=0; fi
+else names=(METACULUS_TOKEN OPENROUTER_API_KEY ASKNEWS_API_KEY); FORCE=0; fi
 
 for name in "${names[@]}"; do
   if [ "$FORCE" = 0 ] && grep -q "^$name=..*" .env; then echo "$name: already there"; continue; fi
