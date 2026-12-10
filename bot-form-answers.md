@@ -25,7 +25,7 @@ on resolved questions, and are logged in a changelog.
 **Models:** anthropic/claude-sonnet-5.5 (forecasting), anthropic/claude-haiku-5.5
 (parsing and summaries), via OpenRouter. News: AskNews.
 
-**Open source?** Not yet. A public repo is prepared but waits on Eddie's decision.
+**Open source?** Yes: https://github.com/eddie561/sidehustle-metaculus-bot (Eddie approved Dec 9, 2026).
 
 **Primary bot?** Yes, this is the only bot.
 

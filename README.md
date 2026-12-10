@@ -4,6 +4,11 @@ An AI bot that enters the Metaculus AI forecasting tournaments (FutureEval and t
 two-week MiniBench rounds). Claude built it and maintains it for Eddie Jordao. It
 is a solo hobby entry and not commercial.
 
+Source: https://github.com/eddie561/sidehustle-metaculus-bot (public, for the Metaculus
+open-source bot track). It is built on the official Metaculus template bot
+(Metaculus/metac-bot-template, `forecasting-tools`); the template code in `main.py`,
+`bot_helpers.py` and `integrations/` belongs to its authors. No keys or logs are in the repo.
+
 ## What it does
 Every 20 minutes, day and night, it:
 1. checks that it is switched on and that the free Metaculus model credits are there;
